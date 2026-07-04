@@ -1,0 +1,6 @@
+Debug/
+Release/
+html/
+*.o
+*.d
+*.exe
